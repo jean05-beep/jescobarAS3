@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jescobarAS3.Views.vTres"
+             Title="Registro">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="15">
+
+        <Label Text="REGISTRO DE USUARIO"
+               FontSize="30"
+               HorizontalOptions="Center" />
+
+        <Entry x:Name="txtUsuario"
+               Placeholder="Ingrese su usuario" />
+
+        <Entry x:Name="txtContrasena"
+               IsPassword="True"
+               Placeholder="Ingrese su contraseña" />
+
+        <Button Text="Guardar y Salir"
+                Clicked="btnSalir_Clicked" />
+
+    </VerticalStackLayout>
+</ContentPage>

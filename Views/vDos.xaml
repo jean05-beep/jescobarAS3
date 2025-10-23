@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jescobarAS3.Views.vDos"
+             Title="vDos">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="15">
+
+        <Label Text="VISTA DOS"
+               FontSize="30"
+               HorizontalOptions="Center" />
+
+        <!-- Labels que muestran los datos -->
+        <Label x:Name="lbldato1"
+               FontSize="20"
+               TextColor="Blue"
+               HorizontalOptions="Center" />
+
+        <Label x:Name="lbldato2"
+               FontSize="20"
+               TextColor="Red"
+               HorizontalOptions="Center" />
+
+        <Button Text="Regresar"
+                Clicked="btnRegresar_Clicked" />
+    </VerticalStackLayout>
+</ContentPage>
